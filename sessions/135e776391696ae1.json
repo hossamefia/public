@@ -4,13 +4,9 @@
   "transfer": "da932615",
   "total": 1,
   "seq": 0,
-  "type": "hel",
-  "rev": 1,
-  "state": "missing",
-  "windows": [
-    "MQ3:2pMmFQAAAAEAAAAAAAAAAYA="
-  ],
-  "t": "2026-12-13T14:05:14.125037Z",
-  "camFps": 34,
-  "codeFps": 19
+  "type": "done",
+  "rev": 2,
+  "state": "complete",
+  "windows": [],
+  "t": "2026-12-13T14:05:35.367405Z"
 }
