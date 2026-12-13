@@ -1,0 +1,16 @@
+{
+  "v": 2,
+  "session": "135e776391696ae1",
+  "transfer": "da932615",
+  "total": 1,
+  "seq": 0,
+  "type": "hel",
+  "rev": 1,
+  "state": "missing",
+  "windows": [
+    "MQ3:2pMmFQAAAAEAAAAAAAAAAYA="
+  ],
+  "t": "2026-12-13T14:05:14.125037Z",
+  "camFps": 34,
+  "codeFps": 19
+}
