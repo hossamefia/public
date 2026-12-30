@@ -3,19 +3,19 @@
   "session": "e8ee320f4286d3ce",
   "transfer": "d97f1618",
   "total": 13076,
-  "seq": 5,
+  "seq": 6,
   "type": "chk",
-  "rev": 5,
+  "rev": 6,
   "state": "missing",
   "windows": [],
-  "t": "2026-12-30T13:35:34.867744Z",
-  "camFps": 18,
+  "t": "2026-12-30T13:36:56.184747Z",
+  "camFps": 17,
   "stats": {
-    "new": 3687,
-    "reads": 3733,
-    "rereads": 46,
+    "new": 1233,
+    "reads": 1329,
+    "rereads": 96,
     "corrupt": 0,
-    "seconds": 204.28,
-    "distinct": 3687
+    "seconds": 78.31,
+    "distinct": 1233
   }
 }
